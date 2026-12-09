@@ -34,19 +34,16 @@ internal sealed class MarkupWindow : Window
         Background = Brushes.Transparent;
         TransparencyLevelHint = [WindowTransparencyLevel.Transparent];
 
-        var center = new PixelPoint(captureBounds.X + captureBounds.Width / 2, captureBounds.Y + captureBounds.Height / 2);
-        var screen = Screens.ScreenFromPoint(center) ?? Screens.Primary;
-        var workArea = screen?.WorkingArea ?? captureBounds;
+        // Avalonia's Windows backend uses MonitorFromRect, which chooses the largest intersection.
+        var screen = Screens.ScreenFromBounds(captureBounds) ?? Screens.Primary;
+        var bounds = screen is null
+            ? captureBounds
+            : OverlayPlacement.Fit(captureBounds, screen.Bounds, screen.WorkingArea);
         var dpiScale = screen?.Scaling ?? 1;
-        var fit = Math.Min(1, Math.Min((double)workArea.Width / captureBounds.Width,
-            (double)workArea.Height / captureBounds.Height));
-        var width = captureBounds.Width * fit;
-        var height = captureBounds.Height * fit;
-        Width = width / dpiScale;
-        Height = height / dpiScale;
-        Position = new PixelPoint(
-            Math.Clamp(captureBounds.X, workArea.X, workArea.Right - (int)width),
-            Math.Clamp(captureBounds.Y, workArea.Y, workArea.Bottom - (int)height));
+        // Move the native window to the target display before assigning its logical size.
+        Position = bounds.Position;
+        Width = bounds.Width / dpiScale;
+        Height = bounds.Height / dpiScale;
 
         _canvas = new DrawingSurface(preview, points => _stroke.TrySetResult(points));
         _hintText = new TextBlock { Text = ModText.DrawHint(isEnglish), Foreground = Brushes.White, FontSize = 13 };

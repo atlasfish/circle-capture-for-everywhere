@@ -25,6 +25,7 @@ After clicking a quick-request chip or pressing Enter, the overlay smoothly shri
 
 - **Friendlier screen-perception entry**: No rectangular crop juggling or manual file attachments—just circle what caught your eye and ask.
 - **Selection-relative translucent composer**: Appears near your selection (preferring below, falling back above) and stays inside the window bounds.
+- **Multiple displays**: The preview stays over the captured window on its own display, including displays with different scaling. If the window spans displays, the full preview fits on the display with the largest overlap.
 - **One-click customizable quick requests**: Defaults to **Explain**, **Fix issue**, and **Translate** (click a chip to send immediately). Click **+** to add your own, or right-click any chip to edit or remove it.
 - **Manual or auto-send delivery**: Choose between manual confirmation (default) or auto-send with a configurable `0–60` second delay before the smooth shrink-and-fade exit animation.
 - **Bilingual UI (`Language` setting)**: Follow Everywhere's display language automatically, or switch explicitly between **English** and **简体中文**.
