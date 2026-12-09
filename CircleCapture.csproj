@@ -1,0 +1,34 @@
+<Project Sdk="Everywhere.Modding.Sdk/1.0.0-beta.3">
+  <PropertyGroup>
+    <Version>0.4.0</Version>
+    <TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EverywhereHost Condition="'$(EverywhereHost)' == ''">$(ProgramFiles)/Everywhere</EverywhereHost>
+    <EverywhereHostVersion>[1.0.0-canary.20261208.36,1.1.0-0)</EverywhereHostVersion>
+    <EverywhereModId>atlasfish.circle-capture</EverywhereModId>
+    <EverywhereModCategory>utilities</EverywhereModCategory>
+    <EverywhereModEntryType>CircleCapture.CircleCaptureMod</EverywhereModEntryType>
+    <EverywhereModAuthor>atlasfish</EverywhereModAuthor>
+    <EverywhereModHomepage>https://github.com/atlasfish/circle-capture-for-everywhere</EverywhereModHomepage>
+    <EverywhereModRepository>https://github.com/atlasfish/circle-capture-for-everywhere</EverywhereModRepository>
+    <EverywhereModLicense>MIT</EverywhereModLicense>
+    <EverywhereModLicenseFile>LICENSE</EverywhereModLicenseFile>
+    <EverywhereModIcon>Assets/Icon.svg</EverywhereModIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <EverywhereModLocalization Include="en">
+      <Name>Circle Capture</Name>
+      <Description>A friendlier screen-perception entry mod for Everywhere: freely circle any region on the active window and send the framed screenshot with one-click quick requests.</Description>
+      <Readme>README.md</Readme>
+    </EverywhereModLocalization>
+    <EverywhereModLocalization Include="zh-hans">
+      <Name>圈选截图</Name>
+      <Description>更友好的屏幕感知入口 Mod：在活动窗口上自由画圈，将高亮选区截图配合一键快捷气泡或自定义提问发送给助手。</Description>
+      <Readme>README.zh-Hans.md</Readme>
+    </EverywhereModLocalization>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="LICENSE" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

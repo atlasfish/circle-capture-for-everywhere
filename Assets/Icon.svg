@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141923"/>
+      <stop offset="100%" stop-color="#1E2736"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFAE56"/>
+      <stop offset="35%" stop-color="#F666A5"/>
+      <stop offset="70%" stop-color="#9B79FF"/>
+      <stop offset="100%" stop-color="#4DCFFF"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#bg)"/>
+  <rect x="26" y="28" width="76" height="58" rx="14" fill="none" stroke="url(#glow)" stroke-width="8" filter="url(#blur)" opacity="0.9"/>
+  <rect x="26" y="28" width="76" height="58" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-width="3.5"/>
+  <path d="M 40 58 C 44 42, 74 38, 86 50 C 94 58, 86 73, 66 74 C 48 75, 38 66, 44 54" fill="none" stroke="#EFFEFF" stroke-width="4.5" stroke-linecap="round" opacity="0.92"/>
+  <circle cx="44" cy="54" r="5" fill="#5EF0FF"/>
+  <circle cx="44" cy="54" r="2.6" fill="#FFFFFF"/>
+  <rect x="34" y="96" width="60" height="11" rx="5.5" fill="#BFE6FC" fill-opacity="0.22" stroke="#D4E6FA" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="87" cy="101.5" r="3" fill="#BFE6FC"/>
+</svg>
