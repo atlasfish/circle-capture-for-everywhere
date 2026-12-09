@@ -16,6 +16,11 @@
 
 ![选区高亮与悬浮快捷面板](https://raw.githubusercontent.com/atlasfish/circle-capture-for-everywhere/main/docs/selection-composer.png)
 
+### 3. 自动发送到助手并获得解答
+点击快捷气泡或发送自定义问题后，画面平滑缩小淡出，自动将带高亮选区的整窗截图、提问内容与窗口元信息提交给当前 Everywhere 会话与助手。
+
+![发送给助手后的对话界面](https://raw.githubusercontent.com/atlasfish/circle-capture-for-everywhere/main/docs/chat-result.png)
+
 ## 核心特性
 
 - **更友好的屏幕感知入口**：无需繁琐的矩形框选或手动粘贴截图，像手机“圈选即搜”一样，圈一下就能问助手。

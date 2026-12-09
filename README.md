@@ -16,6 +16,11 @@ Release the mouse button to convert the stroke into a crisp white glowing frame 
 
 ![Framed selection and floating composer](https://raw.githubusercontent.com/atlasfish/circle-capture-for-everywhere/main/docs/selection-composer.png)
 
+### 3. Submitted Directly to Your Assistant
+After clicking a quick-request chip or pressing Enter, the overlay smoothly shrinks away and submits the framed screenshot + prompt + window metadata to your active Everywhere conversation.
+
+![Submitted screenshot and assistant response](https://raw.githubusercontent.com/atlasfish/circle-capture-for-everywhere/main/docs/chat-result.png)
+
 ## Features
 
 - **Friendlier screen-perception entry**: No rectangular crop juggling or manual file attachments—just circle what caught your eye and ask.
